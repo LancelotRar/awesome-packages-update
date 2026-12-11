@@ -2,252 +2,252 @@
   "3fui": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "6.6.8@e0ca085b7f4b54c1964ddbb1e8c4f7a36c0c465cf4f1e70d64f895ae3dbde19b"
   },
   "64gram-desktop": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v1.2.15@e95fa3a02b27abf7512af96454bb100e8e5e837db4e858b3a7e0cd4e6d322a39"
   },
   "ainanplayer": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:24:51+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
     "marker": "v4.9.0@0bf1b4c7853231944b55e5d82622764937da62c6e6fd610209ee8fecccbc7ae6"
   },
   "ant-video": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:24:51+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
     "marker": "2.0.6@609aff9de39b9dfb81e92933cc9263f3297e7192fbd115cf764cbd5b0dce5727"
   },
   "bbll": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:16:46+08:00",
     "last_error": "",
     "marker": "1.5.5@d0a022365bce49a4b2ac9dc92bab0a8e894b27e96bdd364d32c14a75666e23f6"
   },
   "bettbox": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:24:51+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
     "marker": "v1.20.4@d2caf86e63dab7d6f1be169887aeab1e89d27055a01b675d2cc38260a2f17979"
   },
   "bitwarden-android": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:16:46+08:00",
     "last_error": "",
     "marker": "v2026.11.1-bwpm@009d482d188237427f6da44c8ae24f1a13eed0e67a94072b2ee85a6774f55645"
   },
   "bitwarden-win": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
-    "marker": "desktop-v2026.11.0@133ef6a6f9510bc18eb680e59b0d13511e21087a838fffb8d38e9802704a4aba"
+    "marker": "desktop-v2026.11.1@56dfa0477eef9e9ff521bd0596c8d846135c7736b7c8b56240d7490dd5102e45"
   },
   "clash-verge-rev": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v2.5.10@8673f0893fd38b9a9bfe267265dcc501165f76f28fdcbe59dea1eb8255921a18"
   },
   "cmfa": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
     "marker": "v2.11.37@7c1e37d281d2e9c04bd1019e599e1b30bc5b29892fda56d546fb787064fb12fa"
   },
   "defender-remover": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "release13-rev1@eb39db7151b8cd1b1cfb5b8a30f6e66972c2cf74cc4dec548fb84db0d522643a"
   },
   "flclash": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
     "marker": "v0.9.5@ded5f2c1788d82a358616365ef97f51d19f3f19ef8de767428ff75a72bcf19f6"
   },
   "fongmi-module": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:24:51+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
     "marker": "c8402bed26aeb2fcb51550744dcfe9cae65a0b266b9e51df8921106428ebda5d"
   },
   "fongmitv": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
     "marker": "5.9.3@b3d69fc75c18e6c4eeebc1e51bc226666e441ce80105bccee416f5ea12d077ce"
   },
   "gkd": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:16:46+08:00",
     "last_error": "",
     "marker": "v1.13.2@66243712bd69fed352e1fd11095bea73cc8ee13287aaf27c2736f916ec5a2746"
   },
   "handbrake": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "1.11.2@665d49c0489356f6ff2011c6e8b5ce882ff206d922c76faec6c5930973e9e27d"
   },
   "heu-kms-activator": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:27:01+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "65.0.1@d20d188bcd6e05899d3cb634dddcef1abc1d709d78f436bb917b7082db3ffab3"
   },
   "jellyfin-androidtv": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v0.20.2@e287c13ddfd451ed17843d0bfd0d66dce588d99a95435e52030d3f3de0d65be5"
   },
   "lenovo-legion-toolkit": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v2.38.0.4@9238147cc2c6c39bf8321d9af9f7c58e17ab079e06238fe62ae341b4cc713084"
   },
   "localsend": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:27:01+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v1.19.0@2d9b3854fd190049545d5551b157c7b533ee24f677e0bc362bdc4d99980180ce"
   },
   "mister-download-manager": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:27:01+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v0.5.2@75006f7f70b2309a98177293e13d3d7036718e210606b61a2876c4b5986ec3a4"
   },
   "moonlight": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:16:46+08:00",
     "last_error": "",
-    "marker": "v12.17@ece7fa43d18f01d065e2ae64f50662f111195022f52a1fd22d21cee54f7e1b68"
+    "marker": "v12.18.1@13e270be86452cc156f31e590b2c8504ef8340308e455cd41cb433dd09f7e09f"
   },
   "nagram-desktop": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:27:01+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v7.4.6.1@7db0249a533820e2abf94b9cd131ecf0a077dfad7adb27286c5c5e60e53e54cb"
   },
   "notepad3": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "RELEASE_7.26.602.1@0e7271ca4433e71e125133badf7a8ffa85d5a86d455eb7f2d5d3c9462e56f2e7"
   },
   "powershell": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v7.7.1@032425a81675174324781d93d0665929ebde19a595d91462a03738283c9ecadc"
   },
   "powertoys": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v0.102.3290@0c57cb65ae22951d9401e996f01582cd93e3ac9068cce0c124468659d9175a83"
   },
   "stranslate": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v2.0.12@40330c0a20d81a0a22d471a40f750ffb62e513e45fb6f90ef0db9bf2fd770713"
   },
   "sunshine": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v2026.1202.61647.杂鱼@17018a90e3c2473c133ceed2e8da50059cec81d734a9b8d9e48ac2279361576f"
   },
   "syncthing": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v2.2.0@5c35429961fc55ad4df5bb11b30e3211d82616cc7c4b6b7c37969937484ee8f7"
   },
   "tailscale-android": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "1.106.4-t88274021a-g546ee14c9@224a1187b8afb0e9780f89c441bede24ed80cb834b1acc0cbd741e807ea1fef2"
   },
   "tubatools": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:27:01+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v1.9.3@112b0752b00db94a915eea8285610bee4bdc49d07b57a0b423e7b6d8732f2162"
   },
   "v2rayn": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "7.25.6@6666f86a18045abbd660f2c3a4478f7a517239b545a33bfd3226273658d203ce"
   },
   "webhtv": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:24:51+08:00",
+    "last_checked": "2026-12-11T20:11:28+08:00",
     "last_error": "",
     "marker": "v5.6.0-202609241253@a46c83fd00df237dace0ce6ef2e8a24e0027435aa56d942142e3737bbf4ab155"
   },
   "windows-terminal": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v1.25.3131.0@181ead52bcb9f324433ecbe63c08b7873cded2848d4f0f829add6bf9d202a0f9"
   },
   "winhance": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "v26.12.09@00091ca904b217e15b07bde2e452b2bb3fe5b4158909d7bd652735109ed0f7ac"
   },
   "winutil": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-10T19:26:36+08:00",
+    "last_checked": "2026-12-11T20:17:50+08:00",
     "last_error": "",
     "marker": "26.11.13@87fb2be4ec82dacb062a0656f41918549bcd32731f67cdb685783ea271464ad4"
   }
