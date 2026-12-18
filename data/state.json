@@ -2,252 +2,252 @@
   "3fui": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
-    "marker": "6.6.10@9c43e96a458b71dc665e7b6a0546ea9027f514b9c18817ed7c16355ad6928f91"
+    "marker": "6.6.12@90b5fcf16097a9566b03048c72273a6377730dd4bbbd7c177ded83490caa07e0"
   },
   "64gram-desktop": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v1.2.16@69ec6582f8c06e352e77a04c93f1ef5b14dfee970d2040c7ce680678801a7d8f"
   },
   "ainanplayer": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:36:48+08:00",
     "last_error": "",
-    "marker": "v4.9.0@0bf1b4c7853231944b55e5d82622764937da62c6e6fd610209ee8fecccbc7ae6"
+    "marker": "v5.0.0@b4dd9082d52582f5dee14957c5b750d1b13aa26d57f34976c62bbdf04f9533f3"
   },
   "ant-video": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:46:38+08:00",
     "last_error": "",
     "marker": "2.0.6@609aff9de39b9dfb81e92933cc9263f3297e7192fbd115cf764cbd5b0dce5727"
   },
   "bbll": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:57:37+08:00",
     "last_error": "",
     "marker": "1.5.5@d0a022365bce49a4b2ac9dc92bab0a8e894b27e96bdd364d32c14a75666e23f6"
   },
   "bettbox": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:46:38+08:00",
     "last_error": "",
     "marker": "v1.20.4@d2caf86e63dab7d6f1be169887aeab1e89d27055a01b675d2cc38260a2f17979"
   },
   "bitwarden-android": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:57:37+08:00",
     "last_error": "",
     "marker": "v2026.12.0-bwpm@27f70e719981148a2561d5cb6ad438f72be24128d54cd60043217ab9c2297a90"
   },
   "bitwarden-win": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:49:31+08:00",
     "last_error": "",
-    "marker": "desktop-v2026.11.1@56dfa0477eef9e9ff521bd0596c8d846135c7736b7c8b56240d7490dd5102e45"
+    "marker": "desktop-v2026.11.2@e214175bb89f8a00c6bc1b23c1e04a26b210f18089700f7cafc0ed3388c841d0"
   },
   "clash-verge-rev": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v2.6.0@7a9c151950d57f3c5b0afe1fbc5fe69802c7c2c6050bc0d902923fc76c55ffc5"
   },
   "cmfa": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:46:38+08:00",
     "last_error": "",
     "marker": "v2.11.38@447cd2a569ee95a9e7c64dad842cc75da337f34dbc17b562daed899a6cd92897"
   },
   "defender-remover": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "release13-rev1@eb39db7151b8cd1b1cfb5b8a30f6e66972c2cf74cc4dec548fb84db0d522643a"
   },
   "flclash": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:46:38+08:00",
     "last_error": "",
     "marker": "v0.9.6@2a143bac1daff73440559495d0482de3836de931ef254269bc024ff967243178"
   },
   "fongmi-module": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:23:43+08:00",
+    "last_checked": "2026-12-18T10:34:02+08:00",
     "last_error": "",
-    "marker": "3062a01109007cd06837663732ea37ff7d6f6fedf0ba3caa7b4e9cba0a26503d"
+    "marker": "66ac98213bf008a747b817617c0870d6f5f15af460d805eaf477e1f51aa69dc3"
   },
   "fongmitv": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:46:38+08:00",
     "last_error": "",
-    "marker": "5.9.3@b3d69fc75c18e6c4eeebc1e51bc226666e441ce80105bccee416f5ea12d077ce"
+    "marker": "5.9.4@ef4f4b8912263d9b5fc027de4a388b3f69e4e6a92282875b1a1d6ba428312371"
   },
   "gkd": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:57:37+08:00",
     "last_error": "",
     "marker": "v1.13.2@66243712bd69fed352e1fd11095bea73cc8ee13287aaf27c2736f916ec5a2746"
   },
   "handbrake": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:00:31+08:00",
     "last_error": "",
     "marker": "1.11.2@665d49c0489356f6ff2011c6e8b5ce882ff206d922c76faec6c5930973e9e27d"
   },
   "heu-kms-activator": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:02:16+08:00",
     "last_error": "",
     "marker": "65.0.1@d20d188bcd6e05899d3cb634dddcef1abc1d709d78f436bb917b7082db3ffab3"
   },
   "jellyfin-androidtv": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v0.20.2@e287c13ddfd451ed17843d0bfd0d66dce588d99a95435e52030d3f3de0d65be5"
   },
   "lenovo-legion-toolkit": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:00:31+08:00",
     "last_error": "",
-    "marker": "v2.38.0.11@e10383c09e4922c5c0b9499d158f9e93069290dc625830de1a8d81c89f282004"
+    "marker": "v2.38.0.13@4adf055e2f8deccee553122b3d959fe11a96f7dad4287049080dc0348b78c6d1"
   },
   "localsend": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:02:16+08:00",
     "last_error": "",
     "marker": "v1.19.1@f41cda45e1f99ac75c8a507fc69480794733ca7b8236199d3147b090a4ec89e3"
   },
   "mister-download-manager": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:02:16+08:00",
     "last_error": "",
     "marker": "v0.6.0@fe55dd6f5619499226ac375d3099a5cb3e325305769b054c8f3fda336819729d"
   },
   "moonlight": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:57:37+08:00",
     "last_error": "",
     "marker": "v12.18.11@f1bb30872da6f73d6c030dca48ea0ed278b5604d146e2b4e1500d6a54ccc82e8"
   },
   "nagram-desktop": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:02:16+08:00",
     "last_error": "",
     "marker": "v7.5.2.2@7ecd55de7c41399008d847e57e3d89bc95013c456def9a0e4e8c62a26e56654f"
   },
   "notepad3": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:57:37+08:00",
     "last_error": "",
     "marker": "RELEASE_7.26.602.1@0e7271ca4433e71e125133badf7a8ffa85d5a86d455eb7f2d5d3c9462e56f2e7"
   },
   "powershell": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v7.7.1@032425a81675174324781d93d0665929ebde19a595d91462a03738283c9ecadc"
   },
   "powertoys": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v0.102.3290@0c57cb65ae22951d9401e996f01582cd93e3ac9068cce0c124468659d9175a83"
   },
   "stranslate": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v2.0.12@40330c0a20d81a0a22d471a40f750ffb62e513e45fb6f90ef0db9bf2fd770713"
   },
   "sunshine": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:57:37+08:00",
     "last_error": "",
     "marker": "v2026.1202.61647.杂鱼@17018a90e3c2473c133ceed2e8da50059cec81d734a9b8d9e48ac2279361576f"
   },
   "syncthing": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v2.2.0@5c35429961fc55ad4df5bb11b30e3211d82616cc7c4b6b7c37969937484ee8f7"
   },
   "tailscale-android": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T10:57:37+08:00",
     "last_error": "",
-    "marker": "1.106.5-t051131ddb-ga2299de8f@85ec0b1cfaae99d5dc94f8752a8f78dac351a03cf2f5f4891083316811da7bdf"
+    "marker": "1.106.7-t6e0a772fa-gcadacfb78@82b41cc20029bcdcf2a0aea08e4625f9c491673d3c89c7a3d2c818932d5abcbd"
   },
   "tubatools": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:02:16+08:00",
     "last_error": "",
     "marker": "v1.9.3@112b0752b00db94a915eea8285610bee4bdc49d07b57a0b423e7b6d8732f2162"
   },
   "v2rayn": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "7.25.6@6666f86a18045abbd660f2c3a4478f7a517239b545a33bfd3226273658d203ce"
   },
   "webhtv": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:23:43+08:00",
+    "last_checked": "2026-12-18T10:34:02+08:00",
     "last_error": "",
     "marker": "v5.6.0-202609241253@a46c83fd00df237dace0ce6ef2e8a24e0027435aa56d942142e3737bbf4ab155"
   },
   "windows-terminal": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v1.25.3131.0@181ead52bcb9f324433ecbe63c08b7873cded2848d4f0f829add6bf9d202a0f9"
   },
   "winhance": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "v26.12.09@00091ca904b217e15b07bde2e452b2bb3fe5b4158909d7bd652735109ed0f7ac"
   },
   "winutil": {
     "alerted": false,
     "failures": 0,
-    "last_checked": "2026-12-17T11:25:45+08:00",
+    "last_checked": "2026-12-18T11:01:32+08:00",
     "last_error": "",
     "marker": "26.12.13@68739a9bf6f9c9bf399862b77745863c26e933a78fe80e95055100709150cb3d"
   }
